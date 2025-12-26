@@ -1,0 +1,529 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2"
+         xmlns="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#">
+
+<owl:Ontology rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2"/>
+
+<owl:ObjectProperty rdf:about="#bindsTo">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasPart">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#locatedIn">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#physicallyConnectedTo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#projectsTo">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+  <owl:inverseOf rdf:resource="#receivesInputFrom"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#receivesInputFrom"/>
+
+<owl:ObjectProperty rdf:about="#releases">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#synthesizedIn">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+</owl:ObjectProperty>
+
+<owl:DatatypeProperty rdf:about="#alternativeName">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#discoveryYear">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#numberOfTransmembraneRegions">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+</owl:DatatypeProperty>
+
+<owl:AnnotationProperty rdf:about="#sourceCitation">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+</owl:AnnotationProperty>
+
+<owl:Class rdf:about="#AnatomicalStructure">
+  <owl:disjointWith rdf:resource="#BioMolecule"/>
+</owl:Class>
+
+<owl:Class rdf:about="#BioMolecule"/>
+
+<owl:Class rdf:about="#AsymmetricSynapse">
+  <rdfs:subClassOf rdf:resource="#Synapse"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#locatedIn"/>
+      <owl:someValuesFrom rdf:resource="#PrefrontalCortex"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type I synapse</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type I synaptic contacts characterized by an intense postsynaptic thickening, generally implicated in excitatory transmission.</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#Synapse"/>
+
+<owl:Class rdf:about="#PrefrontalCortex">
+  <rdfs:subClassOf rdf:resource="#Cortex"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasPart"/>
+      <owl:someValuesFrom rdf:resource="#DopamineReceptor"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf rdf:resource="#DopamineSystem"/>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cortical area that receives the strongest DA input in deep layers V-VI</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#BasalGanglia">
+  <rdfs:subClassOf rdf:resource="#Forebrain"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Forebrain">
+  <rdfs:subClassOf rdf:resource="#BrainRegion"/>
+</owl:Class>
+
+<owl:Class rdf:about="#BrainRegion">
+  <rdfs:subClassOf rdf:resource="#AnatomicalStructure"/>
+</owl:Class>
+
+<owl:Class rdf:about="#COMT">
+  <rdfs:subClassOf rdf:resource="#Enzyme"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#bindsTo"/>
+      <owl:someValuesFrom rdf:resource="#Dopamine"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Catechol-O-metyltransferase</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Catechol-O-methyltransferase, enzyme that catabolizes dopamine in the PFC</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#Enzyme">
+  <rdfs:subClassOf rdf:resource="#BioMolecule"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Dopamine">
+  <rdfs:subClassOf rdf:resource="#Neurotransmitter"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#synthesizedIn"/>
+      <owl:someValuesFrom rdf:resource="#DopaminergicNeuron"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#discoveryYear"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1958</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A distinct bioactive substance in the brain and other peripheral tissues discovery by Carlsson et al., 1958</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#Cell"/>
+
+<owl:Class rdf:about="#Cortex">
+  <rdfs:subClassOf rdf:resource="#Forebrain"/>
+</owl:Class>
+
+<owl:Class rdf:about="#D1_Receptor">
+  <rdfs:subClassOf rdf:resource="#DopamineReceptor"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#bindsTo"/>
+      <owl:someValuesFrom rdf:resource="#Dopamine"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#locatedIn"/>
+      <owl:someValuesFrom rdf:resource="#Cortex"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Gs-coupled receptor subtype that induces phosphorylation of DARPP-32</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#DopamineReceptor">
+  <rdfs:subClassOf rdf:resource="#Receptor"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#numberOfTransmembraneRegions"/>
+      <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">7</owl:cardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+</owl:Class>
+
+<owl:Class rdf:about="#D2_Receptor">
+  <rdfs:subClassOf rdf:resource="#DopamineReceptor"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#bindsTo"/>
+      <owl:someValuesFrom rdf:resource="#Dopamine"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">D2-class subtype</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gi/o coupled receptor with shorter 3rd cytoplasmic loop</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#Neurotransmitter">
+  <rdfs:subClassOf rdf:resource="#BioMolecule"/>
+  <owl:disjointWith rdf:resource="#Receptor"/>
+</owl:Class>
+
+<owl:Class rdf:about="#DopaminergicNeuron">
+  <rdfs:subClassOf rdf:resource="#Neuron"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#projectsTo"/>
+      <owl:someValuesFrom rdf:resource="#Forebrain"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#releases"/>
+      <owl:someValuesFrom rdf:resource="#Dopamine"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neurons residing in the ventral mesencephalon that innervate the forebrain</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#Receptor">
+  <rdfs:subClassOf rdf:resource="#BioMolecule"/>
+</owl:Class>
+
+<owl:Class rdf:about="#DopamineSystem">
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#PrefrontalCortex"/>
+        <rdf:Description rdf:about="#Striatum"/>
+        <rdf:Description rdf:about="#SubstantiaNigraA9"/>
+        <rdf:Description rdf:about="#VTAA10"/>
+      </owl:unionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:subClassOf rdf:resource="#AnatomicalStructure"/>
+  <rdfs:subClassOf rdf:resource="#BrainRegion"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Striatum">
+  <rdfs:subClassOf rdf:resource="#BasalGanglia"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#locatedIn"/>
+      <owl:someValuesFrom rdf:resource="#BasalGanglia"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Caudate and putamen</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf rdf:resource="#DopamineSystem"/>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structures of the basal ganglia that receive by far the densest dopaminergic input</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#SubstantiaNigraA9">
+  <rdfs:subClassOf rdf:resource="#MidBrain"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#locatedIn"/>
+      <owl:someValuesFrom rdf:resource="#MidBrain"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#projectsTo"/>
+      <owl:someValuesFrom rdf:resource="#Striatum"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A9</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf rdf:resource="#DopamineSystem"/>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mesencephalic cell groups designated as A9, generally correspond to the DA cells of the substantia nigra (SN)</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#VTAA10">
+  <rdfs:subClassOf rdf:resource="#MidBrain"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#locatedIn"/>
+      <owl:someValuesFrom rdf:resource="#MidBrain"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A10</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf rdf:resource="#DopamineSystem"/>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mesencephalic cell group designated as A10 corresponds to the DA cells of the ventral tegmental area (VTA)</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#DopamineTransporter">
+  <rdfs:subClassOf rdf:resource="#Transporter"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#bindsTo"/>
+      <owl:someValuesFrom rdf:resource="#Dopamine"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DAT</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transporter responsible for DA uptake, accounting for ~95% of uptake in the striatum but only ~40% in the PFC</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#Transporter">
+  <rdfs:subClassOf rdf:resource="#BioMolecule"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Neuron">
+  <rdfs:subClassOf rdf:resource="#Cell"/>
+</owl:Class>
+
+<owl:Class rdf:about="#GABA">
+  <rdfs:subClassOf rdf:resource="#Neurotransmitter"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#synthesizedIn"/>
+      <owl:someValuesFrom rdf:resource="#GABAergicNeuron"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gamma-aminobutyric acid</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inhibitory neurotransmitter found in interneurons of the VTA and PFC</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#GABAergicNeuron">
+  <rdfs:subClassOf rdf:resource="#Neuron"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#locatedIn"/>
+      <owl:someValuesFrom rdf:resource="#VTAA10"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interneuron</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fast-spiking interneurons containing parvalbumin found in the PFC and VTA</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#MidBrain">
+  <rdfs:subClassOf rdf:resource="#BrainRegion"/>
+</owl:Class>
+
+<owl:Class rdf:about="#PyramidalNeuron">
+  <rdfs:subClassOf rdf:resource="#Neuron"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#locatedIn"/>
+      <owl:someValuesFrom rdf:resource="#Cortex"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pyramidal cell</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Major excitatory projection neurons in the cortex, heavily modulated by dopamine</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#RetrorubralAreaA8">
+  <rdfs:subClassOf rdf:resource="#MidBrain"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#locatedIn"/>
+      <owl:someValuesFrom rdf:resource="#MidBrain"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A8</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mesencephalic cell group designated as A8, generally corresponds to the retrorubral area</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#StudiedSamples">
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:oneOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#D1_receptor_instance"/>
+        <rdf:Description rdf:about="#Dopamine_instance"/>
+        <rdf:Description rdf:about="#VTAA10_instance"/>
+      </owl:oneOf>
+    </owl:Class>
+  </owl:equivalentClass>
+</owl:Class>
+
+<owl:Class rdf:about="#SymmetricSynapse">
+  <rdfs:subClassOf rdf:resource="#Synapse"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#locatedIn"/>
+      <owl:someValuesFrom rdf:resource="#PrefrontalCortex"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#alternativeName"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type II synapse</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <sourceCitation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type II synaptic contacts generally associated with inhibitory neurotransmission</sourceCitation>
+</owl:Class>
+
+<owl:Class rdf:about="#NewDrug">
+  <rdfs:subClassOf rdf:resource="#BioMolecule"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#bindsTo"/>
+      <owl:someValuesFrom rdf:resource="#D1_Receptor"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#bindsTo"/>
+      <owl:allValuesFrom rdf:resource="#D1_Receptor"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#bindsTo"/>
+      <owl:onClass rdf:resource="#D1_Receptor"/>
+      <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#bindsTo"/>
+      <owl:onClass rdf:resource="#D1_Receptor"/>
+      <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5</owl:maxQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#discoveryYear"/>
+      <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</owl:hasValue>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+</owl:Class>
+
+<owl:NamedIndividual rdf:about="#D1_receptor_instance">
+  <rdf:type rdf:resource="#D1_Receptor"/>
+  <rdf:type rdf:resource="#StudiedSamples"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Dopamine_instance">
+  <rdf:type rdf:resource="#Dopamine"/>
+  <rdf:type rdf:resource="#StudiedSamples"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#VTAA10_instance">
+  <rdf:type rdf:resource="#VTAA10"/>
+  <physicallyConnectedTo rdf:resource="#SubstantiaNigraA9_instance"/>
+  <projectsTo rdf:resource="#Striatum_instance"/>
+  <rdf:type rdf:resource="#StudiedSamples"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AsymmetricSynapse_instance">
+  <rdf:type rdf:resource="#AsymmetricSynapse"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#COMT_instance">
+  <rdf:type rdf:resource="#COMT"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#D2_receptor_instance">
+  <rdf:type rdf:resource="#D2_Receptor"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAT_instance">
+  <rdf:type rdf:resource="#DopamineTransporter"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DopaminergicNeuron_instance">
+  <rdf:type rdf:resource="#DopaminergicNeuron"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GABA_instance">
+  <rdf:type rdf:resource="#GABA"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GABAergicNeuron_instance">
+  <rdf:type rdf:resource="#GABAergicNeuron"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PrefrontalCortex_instance">
+  <rdf:type rdf:resource="#PrefrontalCortex"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PyramidalNeuron_instance">
+  <rdf:type rdf:resource="#PyramidalNeuron"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#RetrorubralAreaA8_instance">
+  <rdf:type rdf:resource="#RetrorubralAreaA8"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Striatum_instance">
+  <rdf:type rdf:resource="#Striatum"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SubstantiaNigraA9_instance">
+  <rdf:type rdf:resource="#SubstantiaNigraA9"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SymmetricSynapse_instance">
+  <rdf:type rdf:resource="#SymmetricSynapse"/>
+</owl:NamedIndividual>
+
+
+</rdf:RDF>

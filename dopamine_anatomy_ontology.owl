@@ -1,0 +1,788 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2/"
+     xml:base="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-2="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#sourceCitation -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#sourceCitation">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#bindsTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#bindsTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#hasPart -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#hasPart">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#locatedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#locatedIn">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#physicallyConnectedTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#physicallyConnectedTo">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#projectsTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#projectsTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#receivesInputFrom"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#receivesInputFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#receivesInputFrom"/>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#releases -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#releases">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#synthesizedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#synthesizedIn">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#discoveryYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#discoveryYear">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#numberOfTransmembraneRegions -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#numberOfTransmembraneRegions">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#AnatomicalStructure -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#AnatomicalStructure">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BioMolecule"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#AsymmetricSynapse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#AsymmetricSynapse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Synapse"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#locatedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PrefrontalCortex"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>Type I synapse</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Type I synaptic contacts characterized by an intense postsynaptic thickening, generally implicated in excitatory transmission.</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BasalGanglia -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BasalGanglia">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Forebrain"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BioMolecule -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BioMolecule"/>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BrainRegion -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BrainRegion">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#AnatomicalStructure"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#COMT -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#COMT">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Enzyme"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#bindsTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Dopamine"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>Catechol-O-metyltransferase</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Catechol-O-methyltransferase, enzyme that catabolizes dopamine in the PFC</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Cell -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Cell"/>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Cortex -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Cortex">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Forebrain"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#D1_Receptor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#D1_Receptor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopamineReceptor"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#bindsTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Dopamine"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#locatedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Cortex"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>The Gs-coupled receptor subtype that induces phosphorylation of DARPP-32</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#D2_Receptor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#D2_Receptor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopamineReceptor"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#bindsTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Dopamine"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>D2-class subtype</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Gi/o coupled receptor with shorter 3rd cytoplasmic loop</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Dopamine -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Dopamine">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Neurotransmitter"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#synthesizedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopaminergicNeuron"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#discoveryYear"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1958</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>A distinct bioactive substance in the brain and other peripheral tissues discovery by Carlsson et al., 1958</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopamineReceptor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopamineReceptor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Receptor"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#numberOfTransmembraneRegions"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">7</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopamineSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopamineSystem">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PrefrontalCortex"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Striatum"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SubstantiaNigraA9"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#VTAA10"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#AnatomicalStructure"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopamineTransporter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopamineTransporter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Transporter"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#bindsTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Dopamine"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>DAT</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Transporter responsible for DA uptake, accounting for ~95% of uptake in the striatum but only ~40% in the PFC</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopaminergicNeuron -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopaminergicNeuron">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Neuron"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#projectsTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Forebrain"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#releases"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Dopamine"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Neurons residing in the ventral mesencephalon that innervate the forebrain</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Enzyme -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Enzyme">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BioMolecule"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Forebrain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Forebrain">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BrainRegion"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#GABA -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#GABA">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Neurotransmitter"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#synthesizedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#GABAergicNeuron"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>Gamma-aminobutyric acid</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Inhibitory neurotransmitter found in interneurons of the VTA and PFC</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#GABAergicNeuron -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#GABAergicNeuron">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Neuron"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#locatedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#VTAA10"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>Interneuron</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Fast-spiking interneurons containing parvalbumin found in the PFC and VTA</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#MidBrain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#MidBrain">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BrainRegion"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Neuron -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Neuron">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Cell"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Neurotransmitter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Neurotransmitter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BioMolecule"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Receptor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PrefrontalCortex -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PrefrontalCortex">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Cortex"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#hasPart"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopamineReceptor"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Cortical area that receives the strongest DA input in deep layers V-VI</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PyramidalNeuron -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PyramidalNeuron">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Neuron"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#locatedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Cortex"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>Pyramidal cell</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Major excitatory projection neurons in the cortex, heavily modulated by dopamine</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Receptor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Receptor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BioMolecule"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#RetrorubralAreaA8 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#RetrorubralAreaA8">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#MidBrain"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#locatedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#MidBrain"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>A8</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Mesencephalic cell group designated as A8, generally corresponds to the retrorubral area</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Striatum -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Striatum">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BasalGanglia"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#locatedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BasalGanglia"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>Caudate and putamen</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Structures of the basal ganglia that receive by far the densest dopaminergic input</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#StudiedSamples -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#StudiedSamples">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#D1_receptor_instance"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Dopamine_instance"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#VTAA10_instance"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SubstantiaNigraA9 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SubstantiaNigraA9">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#MidBrain"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#locatedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#MidBrain"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#projectsTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Striatum"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>A9</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Mesencephalic cell groups designated as A9, generally correspond to the DA cells of the substantia nigra (SN)</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SymmetricSynapse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SymmetricSynapse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Synapse"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#locatedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PrefrontalCortex"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>Type II synapse</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Type II synaptic contacts generally associated with inhibitory neurotransmission</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Synapse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Synapse"/>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Transporter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Transporter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#BioMolecule"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#VTAA10 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#VTAA10">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#MidBrain"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#locatedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#MidBrain"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#alternativeName"/>
+                <owl:hasValue>A10</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <untitled-ontology-2:sourceCitation>Mesencephalic cell group designated as A10 corresponds to the DA cells of the ventral tegmental area (VTA)</untitled-ontology-2:sourceCitation>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#AsymmetricSynapse_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#AsymmetricSynapse_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#AsymmetricSynapse"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#COMT_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#COMT_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#COMT"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#D1_receptor_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#D1_receptor_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#D1_Receptor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#D2_receptor_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#D2_receptor_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#D2_Receptor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DAT_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DAT_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopamineTransporter"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Dopamine_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Dopamine_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Dopamine"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopaminergicNeuron_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopaminergicNeuron_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#DopaminergicNeuron"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#GABA_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#GABA_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#GABA"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#GABAergicNeuron_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#GABAergicNeuron_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#GABAergicNeuron"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PrefrontalCortex_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PrefrontalCortex_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PrefrontalCortex"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PyramidalNeuron_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PyramidalNeuron_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#PyramidalNeuron"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#RetrorubralAreaA8_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#RetrorubralAreaA8_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#RetrorubralAreaA8"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Striatum_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Striatum_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Striatum"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SubstantiaNigraA9_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SubstantiaNigraA9_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SubstantiaNigraA9"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SymmetricSynapse_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SymmetricSynapse_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SymmetricSynapse"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#VTAA10_instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#VTAA10_instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#VTAA10"/>
+        <untitled-ontology-2:physicallyConnectedTo rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#SubstantiaNigraA9_instance"/>
+        <untitled-ontology-2:projectsTo rdf:resource="http://www.semanticweb.org/admin/ontologies/2025/11/untitled-ontology-2#Striatum_instance"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
